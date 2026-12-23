@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom';
 import { WagmiProvider } from 'wagmi';  // Hypothetical new component
-import { wagmiConfig } from './wagmiconfig';
+import { wagmiConfig } from './wagmiConfig';
 import App from './App';
 
 ReactDOM.render(
